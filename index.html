@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Chronograph</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="device">
+  <div class="topbar">
+    <span class="eyebrow">Chronograph</span>
+    <span class="clock" id="clock">--:--:--</span>
+  </div>
+
+  <div class="dial-wrap">
+    <svg class="ring" viewBox="0 0 260 260">
+      <circle class="ring-track" cx="130" cy="130" r="118"></circle>
+      <circle class="ring-sweep" id="ringSweep" cx="130" cy="130" r="118"
+        stroke-dasharray="741.4" stroke-dashoffset="741.4"></circle>
+    </svg>
+    <div class="readout">
+      <div class="time-main">
+        <span id="mainTime">00:00</span><span class="cs" id="csTime">.00</span>
+      </div>
+      <div class="state-label" id="stateLabel">Ready</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button class="btn-ghost" id="lapBtn" disabled>Lap</button>
+    <button class="btn-primary" id="startBtn">Start</button>
+    <button class="btn-danger" id="resetBtn" disabled>Reset</button>
+  </div>
+
+  <div class="laps-header">
+    <span class="eyebrow">Laps</span>
+    <button class="btn-ghost" id="copyBtn" style="display:none;">Copy</button>
+  </div>
+  <div class="laps" id="lapsList">
+    <div class="empty-laps" id="emptyLaps">No laps recorded yet</div>
+  </div>
+
+  <div class="hint">
+    <kbd>Space</kbd> start/pause &nbsp; <kbd>L</kbd> lap &nbsp; <kbd>R</kbd> reset
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
